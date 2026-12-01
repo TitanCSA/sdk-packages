@@ -94,6 +94,15 @@ def main():
     ] + [
         dict(asset, channel=f"Demo {role}") for role, asset in demo["assets"].items()
     ]
+    mirror = PUBLICATION["configcsa_downloads"]
+    for role in mirror["roles"]:
+        original = demo["assets"][role]
+        filename = urlsplit(original["url"]).path.rsplit("/", 1)[-1]
+        assets.append({
+            "channel": f"ConfigCSA {role}",
+            "url": mirror["base_url"] + filename,
+            "sha256": original["sha256"],
+        })
     with ThreadPoolExecutor(max_workers=5) as pool:
         for message in pool.map(verify_asset, assets):
             print(message)

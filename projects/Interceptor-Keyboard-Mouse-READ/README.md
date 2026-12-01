@@ -144,4 +144,4 @@ Use the SDK supplied with the exact installed edition. The commercial SDK adds `
 
 ## Publication checks
 
-Run `python scripts/verify_read_publication.py --online` from the catalog root to check the published package files, checksums and entry points. [GitHub Actions](https://github.com/TitanCSA/sdk-packages/actions/workflows/verify-read-publication.yml) runs the same check when the publication manifest changes.
+Run `python scripts/verify_read_publication.py --online` from the catalog root to check the published package files, checksums and entry points. The demo, example and SDK ZIPs served by ConfigCSA must match the GitHub release. [GitHub Actions](https://github.com/TitanCSA/sdk-packages/actions/workflows/verify-read-publication.yml) runs the same check when the publication manifest changes.

@@ -113,5 +113,13 @@
       "url": "https://jitpack.io/com/github/TitanCSA/sdk-packages/read-java-v1.0.11-r3/sdk-packages-read-java-v1.0.11-r3.jar",
       "sha256": "1bdad4fd1a466fe0f0682f4423e97c6e04c5681d978ef65e3aad467d050feea9"
     }
-  ]
+  ],
+  "configcsa_downloads": {
+    "base_url": "https://licences.configcsa.com/interceptor-keyboard-mouse-read/downloads/",
+    "roles": [
+      "archive",
+      "examples",
+      "sdk"
+    ]
+  }
 }
