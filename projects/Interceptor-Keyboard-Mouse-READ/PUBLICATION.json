@@ -101,8 +101,7 @@
     {
       "channel": "Dart",
       "url": "https://raw.githubusercontent.com/TitanCSA/sdk-packages/0859a8e90f30be89d29a7e3c0ebd70cbe939f8d0/pubspec.yaml",
-      "sha256": "e9a0a6a191326daf5fc25483ed89e62458b0bec169d1080b0c534dc6c95d6715",
-      "local": "projects/Interceptor-Keyboard-Mouse-READ/bindings/dart/pubspec.yaml"
+      "sha256": "e9a0a6a191326daf5fc25483ed89e62458b0bec169d1080b0c534dc6c95d6715"
     }
   ]
 }

@@ -3,6 +3,7 @@ description: Windows x64 Dart SDK for the matching signed Interceptor Keyboard M
 version: 1.0.11
 homepage: https://titancsa.github.io/projects/interceptor-keyboard-mouse-read/
 repository: https://github.com/TitanCSA/sdk-packages/tree/main/projects/Interceptor-Keyboard-Mouse-READ/bindings/dart
+issue_tracker: https://github.com/TitanCSA/Interceptor-Keyboard-Mouse-READ/issues
 environment:
   sdk: '>=3.7.0 <4.0.0'
 dependencies:
