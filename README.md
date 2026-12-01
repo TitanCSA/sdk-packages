@@ -164,6 +164,7 @@ Un dossier par projet rassemble les sources SDK, recettes, licences, documentati
 | Interception-V2 | [Guide et sources](projects/Interception-V2/README.md) |
 | Interceptor | [Guide et sources](projects/Interceptor/README.md) |
 | Interceptor-Gamepad-Controller | [Guide et sources](projects/Interceptor-Gamepad-Controller/README.md) |
+| Interceptor-Keyboard-Mouse-READ | [Archive C++17 et exemples](projects/Interceptor-Keyboard-Mouse-READ/README.md) |
 | Interceptor-Keyboard-Mouse | [Guide et sources](projects/Interceptor-Keyboard-Mouse/README.md) |
 | Interceptor-MultiLang | [Guide et sources](projects/Interceptor-MultiLang/README.md) |
 | Network-Emulation-SDK | [Guide et sources](projects/Network-Emulation-SDK/README.md) |
