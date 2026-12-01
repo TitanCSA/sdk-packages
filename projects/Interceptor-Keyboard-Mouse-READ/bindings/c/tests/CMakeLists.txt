@@ -3,4 +3,4 @@ project(ReadBridgeFixture LANGUAGES CXX)
 
 add_library(InterceptorReadC SHARED fixture.cpp)
 target_compile_definitions(InterceptorReadC PRIVATE INTERCEPTOR_READ_C_EXPORTS)
-target_include_directories(InterceptorReadC PRIVATE ..)\n
+target_include_directories(InterceptorReadC PRIVATE ..)

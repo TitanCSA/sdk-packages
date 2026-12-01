@@ -1,0 +1,37 @@
+
+context:
+  name: interceptor-keyboard-mouse-read
+  version: 1.0.11.26
+  wheel: interceptor_keyboard_mouse_read-1.0.11.26-py3-none-win_amd64.whl
+
+package:
+  name: ${{ name }}
+  version: ${{ version }}
+
+source:
+  url: https://github.com/TitanCSA/sdk-packages/releases/download/keyboard-mouse-read-bindings-v1.0.11.26/${{ wheel }}
+  sha256: 7e38e7b9e88c283c6b7e30e41c3883c0093e9375abdf7622d1b3eff253281de7
+
+build:
+  number: 0
+  skip: not win or not x86_64
+  script:
+    - python -m pip install --no-deps --no-build-isolation "%SRC_DIR%\${{ wheel }}"
+
+requirements:
+  host:
+    - python ${{ python }}.*
+    - pip
+  run:
+    - python >=3.9
+
+tests:
+  - script:
+      - python -c "import ctypes; import interceptor_keyboard_mouse_read as read; assert ctypes.sizeof(read.Input) == 36; read._bridge()"
+
+about:
+  homepage: https://titancsa.github.io/projects/interceptor-keyboard-mouse-read/
+  summary: Windows x64 Python SDK for Interceptor Keyboard Mouse READ
+  description: Install the matching signed Windows driver separately.
+  license: MIT
+  license_file: LICENSE
