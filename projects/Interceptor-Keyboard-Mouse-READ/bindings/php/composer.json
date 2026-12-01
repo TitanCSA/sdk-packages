@@ -1,0 +1,19 @@
+{
+  "name": "titancsa/interceptor-keyboard-mouse-read",
+  "type": "library",
+  "description": "Windows x64 PHP SDK for Interceptor Keyboard Mouse READ demo 1.0.11.26",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.1",
+    "ext-ffi": "*"
+  },
+  "autoload": {
+    "files": [
+      "src/Read.php"
+    ]
+  },
+  "homepage": "https://titancsa.github.io/projects/interceptor-keyboard-mouse-read/",
+  "support": {
+    "source": "https://github.com/TitanCSA/sdk-packages/tree/main/projects/Interceptor-Keyboard-Mouse-READ/bindings/php"
+  }
+}
