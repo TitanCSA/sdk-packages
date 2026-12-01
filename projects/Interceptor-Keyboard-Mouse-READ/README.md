@@ -48,6 +48,35 @@ With either CMake integration, use `find_package(InterceptorRead CONFIG REQUIRED
 - [Node.js and TypeScript](bindings/node/)
 - [.NET](bindings/dotnet/)
 - [PowerShell](bindings/powershell/)
+- [Go](bindings/go/)
+
+### Install a binding
+
+For Python on Windows x64, install the reviewed SDK wheel from GitHub:
+
+```powershell
+python -m pip install "https://github.com/TitanCSA/sdk-packages/releases/download/keyboard-mouse-read-bindings-v1.0.11.26/interceptor_keyboard_mouse_read-1.0.11.26-py3-none-win_amd64.whl#sha256=7e38e7b9e88c283c6b7e30e41c3883c0093e9375abdf7622d1b3eff253281de7"
+```
+
+For Conda, the TitanCSA channel contains Windows x64 builds for CPython 3.10 through 3.15:
+
+```powershell
+conda install --override-channels -c "https://raw.githubusercontent.com/TitanCSA/sdk-packages/8695b889e0dc3ec707f662134be509d51bc45e6c/conda-channel" -c conda-forge interceptor-keyboard-mouse-read=1.0.11.26
+```
+
+For Node.js, install the GitHub package archive:
+
+```powershell
+npm install "https://github.com/TitanCSA/sdk-packages/releases/download/keyboard-mouse-read-bindings-v1.0.11.26/interceptor-keyboard-mouse-read-sdk-1.0.11.tgz"
+```
+
+For .NET 8+, use [`TitanCSA.InterceptorKeyboardMouseRead.SDK` 1.0.11.26](https://www.nuget.org/packages/TitanCSA.InterceptorKeyboardMouseRead.SDK/1.0.11.26):
+
+```powershell
+dotnet add package TitanCSA.InterceptorKeyboardMouseRead.SDK --version 1.0.11.26
+```
+
+For Go, use [the module guide](bindings/go/) and download the C bridge DLL from the bindings release. For PowerShell, extract the module archive and import its `.psd1` file from the extracted directory.
 
 ## First-run check
 
