@@ -49,6 +49,11 @@ With either CMake integration, use `find_package(InterceptorRead CONFIG REQUIRED
 - [.NET](bindings/dotnet/)
 - [PowerShell](bindings/powershell/)
 - [Go](bindings/go/)
+- [Rust](bindings/rust/)
+- [Java](bindings/java/)
+- [PHP](bindings/php/)
+- [Ruby](bindings/ruby/)
+- [Dart](bindings/dart/)
 
 ### Install a binding
 
@@ -78,6 +83,57 @@ dotnet add package TitanCSA.InterceptorKeyboardMouseRead.SDK --version 1.0.11.26
 
 For Go, use [the module guide](bindings/go/) and download the C bridge DLL from the bindings release. For PowerShell, extract the module archive and import its `.psd1` file from the extracted directory.
 
+### Rust, Java, PHP, Ruby and Dart
+
+**Rust.** Add this registry in your project's `.cargo/config.toml`, then use `cargo add interceptor-keyboard-mouse-read@=1.0.11 --registry titancsa`.
+
+```toml
+[registries.titancsa]
+index = "sparse+https://raw.githubusercontent.com/TitanCSA/sdk-packages/1c472d1f655971e20db28e35f428a03ce80960a4/cargo-index/"
+```
+
+**Java.** Add this Maven repository and the matching artifact. Run Java 22+ on Windows x64 with the C bridge and the native-access flag in the [Java guide](bindings/java/).
+
+```xml
+<repositories>
+  <repository>
+    <id>titancsa-read</id>
+    <url>https://raw.githubusercontent.com/TitanCSA/sdk-packages/3404b401188527ace1e9c7f4d4b4d18c78c89ea3/maven-channel</url>
+    <releases><checksumPolicy>fail</checksumPolicy></releases>
+  </repository>
+</repositories>
+<dependencies>
+  <dependency>
+    <groupId>io.github.titancsa</groupId>
+    <artifactId>interceptor-keyboard-mouse-read</artifactId>
+    <version>1.0.11</version>
+  </dependency>
+</dependencies>
+```
+
+**PHP.** Enable FFI on Windows x64 and use the TitanCSA Composer channel.
+
+```powershell
+composer config repositories.titancsa-read composer https://raw.githubusercontent.com/TitanCSA/sdk-packages/b5a619d5112224c64f786076072b333ef950a422/composer-channel
+composer require titancsa/interceptor-keyboard-mouse-read:1.0.11
+```
+
+**Ruby.** Use 64-bit RubyInstaller with UCRT and the Fiddle extension.
+
+```powershell
+gem install interceptor_keyboard_mouse_read --version 1.0.11 --clear-sources --source https://raw.githubusercontent.com/TitanCSA/sdk-packages/d13fb42c766bbb17f803ee0eeab971273708bc9b/rubygems-channel
+```
+
+**Dart.** Add the pinned Git package to your `pubspec.yaml`, then run `dart pub get`. Supply the C bridge DLL when you open the SDK.
+
+```yaml
+dependencies:
+  interceptor_keyboard_mouse_read:
+    git:
+      url: https://github.com/TitanCSA/sdk-packages.git
+      ref: 0859a8e90f30be89d29a7e3c0ebd70cbe939f8d0
+```
+
 ## First-run check
 
 Use the [English first-run and build guide](https://titancsa.github.io/projects/interceptor-keyboard-mouse-read/) or the [French first-run guide](https://titancsa.github.io/fr/essayer-interceptor-read/). For the exact signatures, see the [C++ API reference](https://github.com/TitanCSA/Interceptor-Keyboard-Mouse-READ/blob/main/docs/API.md).
@@ -85,3 +141,7 @@ Use the [English first-run and build guide](https://titancsa.github.io/projects/
 Include `InterceptorRead.h` and compile `InterceptorRead.cpp` once. `Receive` returns the next batch from the kernel queue. Each entry has a `DeviceID`. Forward one entry with `Send` and release capture with `Close`. `ListDevices` returns currently observed endpoints and opens capture if needed. Run examples as administrator with the viewer stopped. The first successful capture starts the one-hour demo timer.
 
 Use the SDK supplied with the exact installed edition. The commercial SDK adds `Verification(key)` and ships in the commercial package.
+
+## Publication checks
+
+Run `python scripts/verify_read_publication.py --online` from the catalog root to check the published package files, checksums and entry points. [GitHub Actions](https://github.com/TitanCSA/sdk-packages/actions/workflows/verify-read-publication.yml) runs the same check when the publication manifest changes.

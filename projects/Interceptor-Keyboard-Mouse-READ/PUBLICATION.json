@@ -1,0 +1,108 @@
+{
+  "demo_tag": "demo-1.0.11.26-r4",
+  "driver_demo": "1.0.11.26",
+  "portal_manifest": "https://titancsa.github.io/integration.json",
+  "product_pages": [
+    "https://titancsa.github.io/projects/interceptor-keyboard-mouse-read/",
+    "https://titancsa.github.io/fr/essayer-interceptor-read/",
+    "https://licences.configcsa.com/interceptor-keyboard-mouse-read",
+    "https://licences.configcsa.com/interceptor-keyboard-mouse-read/docs",
+    "https://licences.configcsa.com/interceptor-keyboard-mouse-read/sdk"
+  ],
+  "nuget_names": [
+    "TitanCSA.InterceptorKeyboardMouseRead.Native",
+    "TitanCSA.InterceptorKeyboardMouseRead.SDK"
+  ],
+  "artifacts": [
+    {
+      "channel": "Conda",
+      "url": "https://raw.githubusercontent.com/TitanCSA/sdk-packages/8695b889e0dc3ec707f662134be509d51bc45e6c/conda-channel/win-64/interceptor-keyboard-mouse-read-1.0.11.26-py310h4656880_0.conda",
+      "sha256": "6a963b0e029e1f616c531865886c30d65c7bf5e8da78c481796a03da751d482e",
+      "local": "conda-channel/win-64/interceptor-keyboard-mouse-read-1.0.11.26-py310h4656880_0.conda"
+    },
+    {
+      "channel": "Conda",
+      "url": "https://raw.githubusercontent.com/TitanCSA/sdk-packages/8695b889e0dc3ec707f662134be509d51bc45e6c/conda-channel/win-64/interceptor-keyboard-mouse-read-1.0.11.26-py311h71d400c_0.conda",
+      "sha256": "7fc9066361fbff01e1e602d347ab4856b62764c8ec542df7a071b56b969ab154",
+      "local": "conda-channel/win-64/interceptor-keyboard-mouse-read-1.0.11.26-py311h71d400c_0.conda"
+    },
+    {
+      "channel": "Conda",
+      "url": "https://raw.githubusercontent.com/TitanCSA/sdk-packages/8695b889e0dc3ec707f662134be509d51bc45e6c/conda-channel/win-64/interceptor-keyboard-mouse-read-1.0.11.26-py312haa78d08_0.conda",
+      "sha256": "f45a23fcb5fa61e4b846bdab8599e64ca71c63e9223460411ab51cebf0cdcae5",
+      "local": "conda-channel/win-64/interceptor-keyboard-mouse-read-1.0.11.26-py312haa78d08_0.conda"
+    },
+    {
+      "channel": "Conda",
+      "url": "https://raw.githubusercontent.com/TitanCSA/sdk-packages/8695b889e0dc3ec707f662134be509d51bc45e6c/conda-channel/win-64/interceptor-keyboard-mouse-read-1.0.11.26-py313h8ca1927_0.conda",
+      "sha256": "c6d9b7e45b824c80de91979929cf2840519a868acc1f180a2f5f619cb5e0fad8",
+      "local": "conda-channel/win-64/interceptor-keyboard-mouse-read-1.0.11.26-py313h8ca1927_0.conda"
+    },
+    {
+      "channel": "Conda",
+      "url": "https://raw.githubusercontent.com/TitanCSA/sdk-packages/8695b889e0dc3ec707f662134be509d51bc45e6c/conda-channel/win-64/interceptor-keyboard-mouse-read-1.0.11.26-py314h7cafbbb_0.conda",
+      "sha256": "9477a0f5640aa10f46c64552acaab2f4dddc91aae0ea7107f0e5fb54592dcfe4",
+      "local": "conda-channel/win-64/interceptor-keyboard-mouse-read-1.0.11.26-py314h7cafbbb_0.conda"
+    },
+    {
+      "channel": "Conda",
+      "url": "https://raw.githubusercontent.com/TitanCSA/sdk-packages/8695b889e0dc3ec707f662134be509d51bc45e6c/conda-channel/win-64/interceptor-keyboard-mouse-read-1.0.11.26-py315h5e08531_0.conda",
+      "sha256": "56fb828b2456c2a4e26290aae9050f54ca5b504e339de0dac8331c5e1c1adfdc",
+      "local": "conda-channel/win-64/interceptor-keyboard-mouse-read-1.0.11.26-py315h5e08531_0.conda"
+    },
+    {
+      "channel": "Cargo",
+      "url": "https://raw.githubusercontent.com/TitanCSA/sdk-packages/d1614b4e77e2eb8615ef980a1e296dec0e83a3b5/distributions/cargo/interceptor-keyboard-mouse-read-1.0.11.crate",
+      "sha256": "12a0808c22a8a178fda74b452c94b50910bdc10852d6efaa56839ba837df5e2c",
+      "local": "distributions/cargo/interceptor-keyboard-mouse-read-1.0.11.crate"
+    },
+    {
+      "channel": "Composer",
+      "url": "https://raw.githubusercontent.com/TitanCSA/sdk-packages/3981ccf5af682303c514551a86a1c1ba09068bbb/distributions/composer/titancsa-interceptor-keyboard-mouse-read-1.0.11.zip",
+      "sha256": "a02d7254cb7ced2645df80dc8bd322df5eb3345ef3f18e8a40ed7370ed6349a4",
+      "local": "distributions/composer/titancsa-interceptor-keyboard-mouse-read-1.0.11.zip"
+    },
+    {
+      "channel": "Maven",
+      "url": "https://raw.githubusercontent.com/TitanCSA/sdk-packages/3404b401188527ace1e9c7f4d4b4d18c78c89ea3/maven-channel/io/github/titancsa/interceptor-keyboard-mouse-read/1.0.11/interceptor-keyboard-mouse-read-1.0.11.jar",
+      "sha256": "b7395850cc37e74147e146b30ca6b1338a3da1640a0d731d625450a7295cba0a",
+      "local": "maven-channel/io/github/titancsa/interceptor-keyboard-mouse-read/1.0.11/interceptor-keyboard-mouse-read-1.0.11.jar"
+    },
+    {
+      "channel": "Maven",
+      "url": "https://raw.githubusercontent.com/TitanCSA/sdk-packages/3404b401188527ace1e9c7f4d4b4d18c78c89ea3/maven-channel/io/github/titancsa/interceptor-keyboard-mouse-read/1.0.11/interceptor-keyboard-mouse-read-1.0.11-sources.jar",
+      "sha256": "536f75e3a63a05ba71cd96bb239b0a005a2db5a0b2831b510d10793bca99708f",
+      "local": "maven-channel/io/github/titancsa/interceptor-keyboard-mouse-read/1.0.11/interceptor-keyboard-mouse-read-1.0.11-sources.jar"
+    },
+    {
+      "channel": "Maven",
+      "url": "https://raw.githubusercontent.com/TitanCSA/sdk-packages/3404b401188527ace1e9c7f4d4b4d18c78c89ea3/maven-channel/io/github/titancsa/interceptor-keyboard-mouse-read/1.0.11/interceptor-keyboard-mouse-read-1.0.11.pom",
+      "sha256": "6d9c559aed121b6b78ecde184ff47edc63ac1474d5f0c61c478bbecf0884ab17",
+      "local": "maven-channel/io/github/titancsa/interceptor-keyboard-mouse-read/1.0.11/interceptor-keyboard-mouse-read-1.0.11.pom"
+    },
+    {
+      "channel": "Ruby",
+      "url": "https://raw.githubusercontent.com/TitanCSA/sdk-packages/d13fb42c766bbb17f803ee0eeab971273708bc9b/rubygems-channel/gems/interceptor_keyboard_mouse_read-1.0.11-x64-mingw-ucrt.gem",
+      "sha256": "00b75400d76316de2f401202b9d7e7c84c6d3e68ab7a215d45f548b6eb2ac760",
+      "local": "rubygems-channel/gems/interceptor_keyboard_mouse_read-1.0.11-x64-mingw-ucrt.gem"
+    },
+    {
+      "channel": "C++ source for Conan and vcpkg",
+      "url": "https://raw.githubusercontent.com/TitanCSA/sdk-packages/8457d9b2c99ac3b204a922b98c2a9ef169fad8e9/release-assets/Interceptor-Keyboard-Mouse-READ/sdk-v1.0.11.26/interceptor-keyboard-mouse-read-sdk-1.0.11.26.tar.gz",
+      "sha256": "386fbf4538fb40fab6c23184e900d20c56633dc951630b27e770287af57ba77b",
+      "local": "release-assets/Interceptor-Keyboard-Mouse-READ/sdk-v1.0.11.26/interceptor-keyboard-mouse-read-sdk-1.0.11.26.tar.gz"
+    },
+    {
+      "channel": "Go",
+      "url": "https://raw.githubusercontent.com/TitanCSA/sdk-packages/8e5ec139b7dc065a7d803e32c5404e5ca6ea93c1/projects/Interceptor-Keyboard-Mouse-READ/bindings/go/go.mod",
+      "sha256": "e52ac63bb9d1b64273b5dbd404277cd18a52e9b7ac4354373687024b443a66fd",
+      "local": "projects/Interceptor-Keyboard-Mouse-READ/bindings/go/go.mod"
+    },
+    {
+      "channel": "Dart",
+      "url": "https://raw.githubusercontent.com/TitanCSA/sdk-packages/0859a8e90f30be89d29a7e3c0ebd70cbe939f8d0/pubspec.yaml",
+      "sha256": "e9a0a6a191326daf5fc25483ed89e62458b0bec169d1080b0c534dc6c95d6715",
+      "local": "projects/Interceptor-Keyboard-Mouse-READ/bindings/dart/pubspec.yaml"
+    }
+  ]
+}
