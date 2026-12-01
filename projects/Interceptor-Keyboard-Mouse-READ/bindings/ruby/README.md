@@ -1,5 +1,13 @@
 # Interceptor Keyboard Mouse READ for Ruby
 
+## Install the gem
+
+Use the TitanCSA RubyGems channel.
+
+```powershell
+gem install interceptor_keyboard_mouse_read --version 1.0.11 --clear-sources --source https://raw.githubusercontent.com/TitanCSA/sdk-packages/d13fb42c766bbb17f803ee0eeab971273708bc9b/rubygems-channel
+```
+
 Use Windows x64 RubyInstaller with UCRT and install the matching signed READ demo 1.0.11.26. Run the application as administrator and stop the input viewer before opening capture.
 
 ```ruby

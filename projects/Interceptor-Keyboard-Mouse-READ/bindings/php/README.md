@@ -1,5 +1,14 @@
 # Interceptor Keyboard Mouse READ for PHP
 
+## Install with Composer
+
+In your project directory, add the TitanCSA Composer channel and require this version.
+
+```powershell
+composer config repositories.titancsa-read composer https://raw.githubusercontent.com/TitanCSA/sdk-packages/b5a619d5112224c64f786076072b333ef950a422/composer-channel
+composer require titancsa/interceptor-keyboard-mouse-read:1.0.11
+```
+
 Use PHP 8.1 or later with FFI enabled on Windows x64. Install the matching signed READ demo 1.0.11.26 separately. Run your CLI program as administrator and close the input viewer before opening capture.
 
 ```php
