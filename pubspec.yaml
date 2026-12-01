@@ -1,0 +1,11 @@
+name: interceptor_keyboard_mouse_read
+description: Windows x64 Dart SDK for the matching signed Interceptor Keyboard Mouse READ demo driver.
+version: 1.0.11
+homepage: https://titancsa.github.io/projects/interceptor-keyboard-mouse-read/
+repository: https://github.com/TitanCSA/sdk-packages/tree/main/projects/Interceptor-Keyboard-Mouse-READ/bindings/dart
+environment:
+  sdk: '>=3.7.0 <4.0.0'
+dependencies:
+  ffi: ^2.2.0
+platforms:
+  windows:
