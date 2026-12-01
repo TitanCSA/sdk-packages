@@ -1,0 +1,36 @@
+{
+  "packages": {
+    "titancsa/interceptor-keyboard-mouse-read": {
+      "1.0.11": {
+        "name": "titancsa/interceptor-keyboard-mouse-read",
+        "type": "library",
+        "description": "Windows x64 PHP SDK for Interceptor Keyboard Mouse READ demo 1.0.11.26",
+        "license": "MIT",
+        "require": {
+          "php": ">=8.1",
+          "ext-ffi": "*"
+        },
+        "autoload": {
+          "files": [
+            "src/Read.php"
+          ]
+        },
+        "homepage": "https://titancsa.github.io/projects/interceptor-keyboard-mouse-read/",
+        "support": {
+          "source": "https://github.com/TitanCSA/sdk-packages/tree/main/projects/Interceptor-Keyboard-Mouse-READ/bindings/php"
+        },
+        "version": "1.0.11",
+        "dist": {
+          "type": "zip",
+          "url": "https://raw.githubusercontent.com/TitanCSA/sdk-packages/3981ccf5af682303c514551a86a1c1ba09068bbb/distributions/composer/titancsa-interceptor-keyboard-mouse-read-1.0.11.zip",
+          "reference": "3981ccf5af682303c514551a86a1c1ba09068bbb",
+          "shasum": "213dea100b83ff0d8ce5a169ccb3a8543f8e53d9"
+        },
+        "extra": {
+          "driver-demo": "1.0.11.26",
+          "sha256": "a02d7254cb7ced2645df80dc8bd322df5eb3345ef3f18e8a40ed7370ed6349a4"
+        }
+      }
+    }
+  }
+}
