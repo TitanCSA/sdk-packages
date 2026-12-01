@@ -1,0 +1,4 @@
+sources:
+  "1.0.11.26":
+    url: "https://raw.githubusercontent.com/TitanCSA/sdk-packages/8457d9b2c99ac3b204a922b98c2a9ef169fad8e9/release-assets/Interceptor-Keyboard-Mouse-READ/sdk-v1.0.11.26/interceptor-keyboard-mouse-read-sdk-1.0.11.26.tar.gz"
+    sha256: "386fbf4538fb40fab6c23184e900d20c56633dc951630b27e770287af57ba77b"
