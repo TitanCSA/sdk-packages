@@ -111,6 +111,8 @@ index = "sparse+https://raw.githubusercontent.com/TitanCSA/sdk-packages/1c472d1f
 </dependencies>
 ```
 
+JitPack also serves the Java SDK. Add the [JitPack repository](https://jitpack.io) at `https://jitpack.io` and use the exact Maven coordinates `com.github.TitanCSA:sdk-packages:read-java-v1.0.11-r3`.
+
 **PHP.** Enable FFI on Windows x64 and use the TitanCSA Composer channel.
 
 ```powershell
@@ -124,15 +126,13 @@ composer require titancsa/interceptor-keyboard-mouse-read:1.0.11
 gem install interceptor_keyboard_mouse_read --version 1.0.11 --clear-sources --source https://raw.githubusercontent.com/TitanCSA/sdk-packages/d13fb42c766bbb17f803ee0eeab971273708bc9b/rubygems-channel
 ```
 
-**Dart.** Add the pinned Git package to your `pubspec.yaml`, then run `dart pub get`. Supply the C bridge DLL when you open the SDK.
+**Dart.** Use Dart 3.7 or later and install from [pub.dev](https://pub.dev/packages/interceptor_keyboard_mouse_read/versions/1.0.11). Supply the C bridge DLL when you open the SDK.
 
-```yaml
-dependencies:
-  interceptor_keyboard_mouse_read:
-    git:
-      url: https://github.com/TitanCSA/sdk-packages.git
-      ref: 0859a8e90f30be89d29a7e3c0ebd70cbe939f8d0
+```powershell
+dart pub add interceptor_keyboard_mouse_read:1.0.11
 ```
+
+The [pinned Git source](https://github.com/TitanCSA/sdk-packages/tree/0859a8e90f30be89d29a7e3c0ebd70cbe939f8d0) is also available.
 
 ## First-run check
 

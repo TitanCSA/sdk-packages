@@ -102,6 +102,16 @@
       "channel": "Dart",
       "url": "https://raw.githubusercontent.com/TitanCSA/sdk-packages/0859a8e90f30be89d29a7e3c0ebd70cbe939f8d0/pubspec.yaml",
       "sha256": "e9a0a6a191326daf5fc25483ed89e62458b0bec169d1080b0c534dc6c95d6715"
+    },
+    {
+      "channel": "pub.dev",
+      "url": "https://pub.dev/api/archives/interceptor_keyboard_mouse_read-1.0.11.tar.gz",
+      "sha256": "8517c0372fe84e25b5251844b644a74551b7fe592a80d9ab2a10b95f12fb3498"
+    },
+    {
+      "channel": "JitPack",
+      "url": "https://jitpack.io/com/github/TitanCSA/sdk-packages/read-java-v1.0.11-r3/sdk-packages-read-java-v1.0.11-r3.jar",
+      "sha256": "1bdad4fd1a466fe0f0682f4423e97c6e04c5681d978ef65e3aad467d050feea9"
     }
   ]
 }

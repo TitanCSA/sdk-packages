@@ -69,7 +69,8 @@ def main():
     if version != BINDINGS["driver_demo"]:
         raise ValueError("The bindings must match the published demo driver version")
     records = PUBLICATION["artifacts"]
-    for asset in records:
+    local_artifacts = [asset for asset in records if "local" in asset]
+    for asset in local_artifacts:
         verify_digest(local_path(asset["local"]).read_bytes(), asset["sha256"], asset["local"])
 
     nuget_manifest = json.loads((ROOT / "nuget-manifest.json").read_text(encoding="utf-8"))
@@ -79,7 +80,7 @@ def main():
     for row in nuget:
         for artifact in row["artifacts"]:
             verify_digest(local_path(artifact["path"]).read_bytes(), artifact["sha256"], artifact["path"])
-    print(f"Verified {len(records)} channel artifacts and {len(nuget)} NuGet packages in the checkout.")
+    print(f"Verified {len(local_artifacts)} channel artifacts and {len(nuget)} NuGet packages in the checkout.")
     if not options.online:
         return
 
