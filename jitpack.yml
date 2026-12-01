@@ -1,4 +1,4 @@
 before_install:
   - bash build-jdk.sh
 install:
-  - 'JAVA_HOME="$PWD/.jitpack-jdk" PATH="$PWD/.jitpack-jdk/bin:$PATH" mvn -B -DskipTests install'
+  - 'JAVA_HOME="$PWD/.jitpack-jdk" PATH="$PWD/.jitpack-jdk/bin:$PATH" .jitpack-maven/bin/mvn -B -DskipTests install'
