@@ -1,0 +1,43 @@
+{
+  "name": "interceptor-keyboard-mouse-read-sdk",
+  "version": "1.0.11",
+  "description": "Windows x64 Node.js SDK for Interceptor Keyboard Mouse READ demo 1.0.11.26",
+  "main": "index.cjs",
+  "types": "index.d.ts",
+  "license": "MIT",
+  "os": [
+    "win32"
+  ],
+  "cpu": [
+    "x64"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "index.cjs",
+    "index.d.ts",
+    "InterceptorReadC.dll",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "prepack": "node -e \"require('node:fs').accessSync('InterceptorReadC.dll')\""
+  },
+  "dependencies": {
+    "koffi": "3.4.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TitanCSA/sdk-packages.git",
+    "directory": "projects/Interceptor-Keyboard-Mouse-READ/bindings/node"
+  },
+  "homepage": "https://titancsa.github.io/projects/interceptor-keyboard-mouse-read/",
+  "keywords": [
+    "windows",
+    "keyboard",
+    "mouse",
+    "per-device-input",
+    "sdk"
+  ]
+}

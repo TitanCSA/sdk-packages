@@ -1,0 +1,42 @@
+name: Publish Interceptor Keyboard Mouse READ to PyPI
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: publish-interceptor-keyboard-mouse-read
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: pypi
+      url: https://pypi.org/project/interceptor-keyboard-mouse-read/
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Stage and verify the reviewed Windows wheel
+        shell: bash
+        run: |
+          python - <<'PY'
+          from hashlib import sha256
+          import json
+          from pathlib import Path
+          import shutil
+
+          metadata = json.loads(Path("projects/Interceptor-Keyboard-Mouse-READ/BINDINGS.json").read_text())
+          binding = next(row for row in metadata["assets"] if row["binding"] == "Python")
+          filename = binding["file"]
+          assert filename == Path(filename).name
+          wheel = Path("distributions/pypi") / filename
+          assert sha256(wheel.read_bytes()).hexdigest() == binding["sha256"]
+          output = Path("publish-read-wheel")
+          output.mkdir()
+          shutil.copyfile(wheel, output / filename)
+          PY
+      - name: Submit the Windows wheel
+        uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086
+        with:
+          packages-dir: publish-read-wheel/

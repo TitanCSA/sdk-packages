@@ -1,0 +1,37 @@
+{
+  "driver_demo": "1.0.11.26",
+  "bridge_abi": 1,
+  "tag": "keyboard-mouse-read-bindings-v1.0.11.26",
+  "assets": [
+    {
+      "binding": "C",
+      "file": "InterceptorReadC-1.0.11.26-win-x64.zip",
+      "sha256": "f5a95f4734d6958b46cf3c11d98016798509bf70a620bd235524fae87a12a187",
+      "url": "https://github.com/TitanCSA/sdk-packages/releases/download/keyboard-mouse-read-bindings-v1.0.11.26/InterceptorReadC-1.0.11.26-win-x64.zip"
+    },
+    {
+      "binding": "Python",
+      "file": "interceptor_keyboard_mouse_read-1.0.11.26-py3-none-win_amd64.whl",
+      "sha256": "7e38e7b9e88c283c6b7e30e41c3883c0093e9375abdf7622d1b3eff253281de7",
+      "url": "https://github.com/TitanCSA/sdk-packages/releases/download/keyboard-mouse-read-bindings-v1.0.11.26/interceptor_keyboard_mouse_read-1.0.11.26-py3-none-win_amd64.whl"
+    },
+    {
+      "binding": "Node.js",
+      "file": "interceptor-keyboard-mouse-read-sdk-1.0.11.tgz",
+      "sha256": "162f7935258e9d979fe32bbfed8fe6da3ad3ec93992495c7c21f57463d666986",
+      "url": "https://github.com/TitanCSA/sdk-packages/releases/download/keyboard-mouse-read-bindings-v1.0.11.26/interceptor-keyboard-mouse-read-sdk-1.0.11.tgz"
+    },
+    {
+      "binding": ".NET",
+      "file": "TitanCSA.InterceptorKeyboardMouseRead.SDK.1.0.11.26.nupkg",
+      "sha256": "3f4b0cc5872d81da05d610f16347b7e9e1f9ba4160f2a1e1cb7a07d38f427be3",
+      "url": "https://github.com/TitanCSA/sdk-packages/releases/download/keyboard-mouse-read-bindings-v1.0.11.26/TitanCSA.InterceptorKeyboardMouseRead.SDK.1.0.11.26.nupkg"
+    },
+    {
+      "binding": "PowerShell",
+      "file": "InterceptorKeyboardMouseRead-1.0.11.26-PowerShell.zip",
+      "sha256": "a8af12c8a7a598414c9eb733237aa288b04337d7d724dfd6c3717b34e3e910bb",
+      "url": "https://github.com/TitanCSA/sdk-packages/releases/download/keyboard-mouse-read-bindings-v1.0.11.26/InterceptorKeyboardMouseRead-1.0.11.26-PowerShell.zip"
+    }
+  ]
+}

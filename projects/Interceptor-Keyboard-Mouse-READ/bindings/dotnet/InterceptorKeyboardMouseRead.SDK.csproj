@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <PackageId>TitanCSA.InterceptorKeyboardMouseRead.SDK</PackageId>
+    <Version>1.0.11.26</Version>
+    <Authors>TitanCSA</Authors>
+    <Description>Windows x64 .NET SDK for the matching Interceptor Keyboard Mouse READ demo driver.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageProjectUrl>https://titancsa.github.io/projects/interceptor-keyboard-mouse-read/</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/TitanCSA/sdk-packages</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\" />
+    <None Include="$(ReadBridgePath)" Pack="true" PackagePath="runtimes/win-x64/native/InterceptorReadC.dll" Condition="'$(ReadBridgePath)' != ''" />
+  </ItemGroup>
+  <Target Name="CheckReadBridge" BeforeTargets="Pack" Condition="!Exists('$(ReadBridgePath)')">
+    <Error Text="Set ReadBridgePath to the Windows x64 InterceptorReadC.dll when packing." />
+  </Target>
+</Project>
