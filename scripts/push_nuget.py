@@ -1,8 +1,8 @@
 from pathlib import Path
 import json,os,subprocess
-from nuget_payload import fetch,verify
+from nuget_payload import fetch, reviewed_packages, verify
 root=Path(__file__).resolve().parents[1];key=os.environ['NUGET_API_KEY'];refusals=[]
-for row in json.loads((root/'nuget-manifest.json').read_text()):
+for row in reviewed_packages():
  artifact=root/row['artifacts'][0]['path'];existing=fetch(row)
  if existing is not None:
   verify(existing,artifact);print('Existing reviewed version verified:',row['name'],flush=True);continue

@@ -6,6 +6,10 @@ on:
         description: NuGet.org profile name (not email)
         required: true
         default: titancsa
+      package:
+        description: Reviewed NuGet package ID to publish (blank selects all)
+        required: false
+        type: string
       check_only:
         description: Verify the publisher policy without submitting packages
         type: boolean
@@ -30,6 +34,8 @@ jobs:
     runs-on: windows-latest
     needs: native-consumer
     environment: nuget
+    env:
+      TITANCSA_NUGET_PACKAGE: ${{ inputs.package }}
     permissions:
       contents: read
       id-token: write

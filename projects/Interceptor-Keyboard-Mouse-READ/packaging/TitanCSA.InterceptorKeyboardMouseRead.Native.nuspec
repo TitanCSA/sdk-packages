@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package>
+  <metadata>
+    <id>TitanCSA.InterceptorKeyboardMouseRead.Native</id>
+    <version>1.0.11.26</version>
+    <authors>TitanCSA</authors>
+    <description>Windows x64 C++17 source SDK for Interceptor Keyboard Mouse READ. Install the matching demo driver separately.</description>
+    <license type="expression">MIT</license>
+    <projectUrl>https://titancsa.github.io/projects/interceptor-keyboard-mouse-read/</projectUrl>
+    <readme>README.md</readme>
+    <repository type="git" url="https://github.com/TitanCSA/Interceptor-Keyboard-Mouse-READ" />
+    <tags>native cpp Windows keyboard mouse SDK</tags>
+  </metadata>
+  <files>
+    <file src="README.md" />
+    <file src="LICENSE" />
+    <file src="TitanCSA.InterceptorKeyboardMouseRead.Native.targets" target="build/native" />
+    <file src="InterceptorRead\InterceptorRead.h" target="build/native/InterceptorRead" />
+    <file src="InterceptorRead\InterceptorRead.cpp" target="build/native/InterceptorRead" />
+  </files>
+</package>

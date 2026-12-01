@@ -946,5 +946,17 @@
         "sha256": "f757176d205a103e50bb94052b9cfd1976fdd493de1bfba9acac38d51a158df3"
       }
     ]
+  },
+  {
+    "project": "Interceptor-Keyboard-Mouse-READ",
+    "registry": "nuget",
+    "name": "TitanCSA.InterceptorKeyboardMouseRead.Native",
+    "version": "1.0.11.26",
+    "artifacts": [
+      {
+        "path": "distributions/nuget/TitanCSA.InterceptorKeyboardMouseRead.Native.1.0.11.26.nupkg",
+        "sha256": "a1390ea1099c82ee45b5bd22c2691151c7453412368e36ba9c5b8d8427fe9b2e"
+      }
+    ]
   }
 ]

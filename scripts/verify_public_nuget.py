@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 import time
 
-from nuget_payload import fetch, verify
+from nuget_payload import fetch, reviewed_packages, verify
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -47,7 +47,7 @@ def main():
     if args.wait_seconds < 0:
         parser.error('--wait-seconds must be non-negative')
 
-    rows = json.loads((ROOT / 'nuget-manifest.json').read_text(encoding='utf-8'))
+    rows = reviewed_packages()
     verified, pending = check_packages(rows, args.wait_seconds)
     result = {'verified': verified, 'indexing_pending': pending}
     output = ROOT / 'nuget-public-verification.json'

@@ -1,0 +1,15 @@
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemDefinitionGroup Condition="'$(Platform)' == 'x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>$(MSBuildThisFileDirectory)InterceptorRead;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup Condition="'$(Platform)' == 'x64'">
+    <ClCompile Include="$(MSBuildThisFileDirectory)InterceptorRead\InterceptorRead.cpp">
+      <ObjectFileName>$(IntDir)TitanCSA_InterceptorRead.obj</ObjectFileName>
+    </ClCompile>
+  </ItemGroup>
+  <Target Name="CheckInterceptorReadPlatform" BeforeTargets="PrepareForBuild" Condition="'$(Platform)' != 'x64'">
+    <Error Text="TitanCSA.InterceptorKeyboardMouseRead.Native requires a Windows x64 C++ project." />
+  </Target>
+</Project>
